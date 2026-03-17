@@ -37,6 +37,7 @@ dependencies:
   fl_chart: ^0.69.2
   web_socket_channel: ^3.0.3
   google_fonts: ^6.3.2
+  mqtt_client: ^10.8.0
 
 dev_dependencies:
   flutter_test:
